@@ -1,0 +1,59 @@
+football_player_tracker/
+│
+├── venv/                           # Environnement virtuel Python
+│   ├── Scripts/
+│   ├── Lib/
+│   └── pyvenv.cfg
+│
+├── src/                            # Code source principal
+│   ├── __init__.py
+│   ├── downloader/                 # Module téléchargement YouTube
+│   │   ├── __init__.py
+│   │   ├── youtube_downloader.py   # Tâche 1 : Téléchargement vidéo
+│   │   └── video_splitter.py       # Tâche 2 : Division en segments 10min
+│   │
+│   ├── detection/                  # Module détection joueur
+│   │   ├── __init__.py
+│   │   ├── player_detector.py      # Tâche 3 : Détection du joueur cible
+│   │   └── ball_detector.py        # Tâche 4 : Détection de la balle
+│   │
+│   ├── tracking/                   # Module tracking
+│   │   ├── __init__.py
+│   │   ├── player_tracker.py       # Tâche 5 : Tracking du joueur
+│   │   └── proximity_detector.py   # Tâche 6 : Détection proximité balle-joueur
+│   │
+│   ├── processing/                 # Module traitement vidéo
+│   │   ├── __init__.py
+│   │   ├── clip_extractor.py       # Tâche 7 : Extraction des segments
+│   │   └── video_compiler.py       # Tâche 8 : Compilation finale
+│   │
+│   └── utils/                      # Utilitaires
+│       ├── __init__.py
+│       ├── config.py               # Configuration globale
+│       └── helpers.py              # Fonctions utilitaires
+│
+├── tests/                          # Tests unitaires
+│   ├── __init__.py
+│   ├── test_downloader.py          # Tests modules téléchargement
+│   ├── test_detection.py           # Tests modules détection
+│   ├── test_tracking.py            # Tests modules tracking
+│   └── test_processing.py          # Tests modules traitement
+│
+├── data/                           # Données de travail
+│   ├── raw/                        # Vidéos téléchargées
+│   ├── processed/                  # Vidéos traitées
+│   ├── segments/                   # Segments de 10min
+│   └── output/                     # Résultats finaux
+│
+├── notebooks/                      # Notebooks pour tests et développement
+│   └── development_tests.ipynb     # Tests rapides et prototyping
+│
+├── requirements.txt                # Dépendances Python
+├── setup.py                        # Installation du package
+├── README.md                       # Documentation
+├── .gitignore                      # Fichiers à ignorer par Git
+│
+└── scripts/                        # Scripts utilitaires
+    ├── setup_env.bat               # Script setup environnement Windows
+    ├── install_deps.bat            # Installation dépendances Windows
+    └── run_pipeline.py             # Script principal d'exécution

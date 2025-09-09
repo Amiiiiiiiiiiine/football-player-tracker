@@ -1,0 +1,20 @@
+# Environnement virtuel
+venv/
+
+echo data/ >> .gitignore
+
+data/
+data/raw/
+data/processed/
+data/segments/
+data/output/
+data/annotations/
+
+# Fichiers Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
